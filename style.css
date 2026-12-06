@@ -399,4 +399,14 @@ footer {
 
 .konten-modal p {
     margin: 15px 0;
+}/* GAMBAR DETAIL PRODUK */
+
+.gambar-detail {
+    width: 100%;
+    max-width: 350px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 15px auto;
+    display: block;
 }
