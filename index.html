@@ -57,7 +57,10 @@
                 data-nama="Roti Cokelat"
                 data-harga="8000"
                 data-diskon="10">
-                Tambah ke Keranjang
+                Tambah ke Keranjang<button type="button" class="lihat-detail"
+    data-deskripsi="Roti lembut dengan isian cokelat yang lezat.">
+    Lihat Detail
+</button>
             </button>
         </div>
 >
@@ -74,7 +77,10 @@
                 data-nama="Roti Keju"
                 data-harga="10000"
                 data-diskon="5">
-                Tambah ke Keranjang
+                Tambah ke Keranjang<button type="button" class="lihat-detail"
+    data-deskripsi="Roti gurih dengan perpaduan keju yang nikmat.">
+    Lihat Detail
+</button>
             </button>
         </div>
 
@@ -91,10 +97,27 @@
                 data-nama="Roti Susu"
                 data-harga="9000"
                 data-diskon="0">
-                Tambah ke Keranjang
+                Tambah ke Keranjang<button type="button" class="lihat-detail"
+    data-deskripsi="Roti lembut dengan rasa susu yang nikmat.">
+    Lihat Detail
+</button>
             </button>
         </div>
-    </section>
+    </section><div id="modal-detail" class="modal-detail" hidden>
+    <div class="konten-modal">
+
+        <button type="button" id="tutup-detail">
+            Tutup
+        </button>
+
+        <h2 id="judul-detail">Nama Produk</h2>
+
+        <p id="deskripsi-detail"></p>
+
+        <p>Harga: <strong id="harga-detail"></strong></p>
+
+    </div>
+</div>
 
     <section id="keranjang">
         <h2>Keranjang Belanja</h2>
