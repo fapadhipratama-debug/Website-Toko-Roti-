@@ -3,22 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Toko Roti Sederhana</title>
+    <title>Toko Roti Lezat</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <header>
         <h1>Roti Lezat</h1>
 
-        <nav><p>Keranjang: <span id="jumlah">0</span></p>
-            <p>Total Belanja: Rp<span id="total">0</span></p>
+        <nav>
+            <a href="#beranda">Beranda</a>
             <a href="#produk">Produk</a>
+            <a href="#checkout">Checkout</a>
             <a href="#kontak">Kontak</a>
-        </nav><p>Keranjang: <span id="jumlah">0</span></p>
+        </nav>
+
+        <p>Keranjang: <span id="jumlah">0</span></p>
+        <p>Total: Rp<span id="total">0</span></p>
     </header>
 
     <main>
+
         <section id="beranda">
             <h2>Selamat Datang di Roti Lezat</h2>
             <p>Roti segar dan lezat untuk menemani harimu.</p>
@@ -27,45 +33,86 @@
 
         <section id="produk">
             <h2>Produk Kami</h2>
-<input
-    type="text"
-    id="cari-produk"
-    placeholder="Cari nama roti..."
->
-            <div class="produk"><button class="tambah-keranjang">Tambah ke Keranjang</button>
-                <h3>Roti Cokelat<button class="tambah-keranjang" data-harga="8000">
-    Tambah ke Keranjang
-</button><div <div class="produk" data-kategori="cokelat">
-    <button class="filter-kategori" data-kategori="semua">
-        Semua
-    </button>
 
-    <button class="filter-kategori" data-kategori="cokelat">
-        Cokelat
-    </button>data-harga="8000" data-diskon="10"
+            <input
+                type="text"
+                id="cari-produk"
+                placeholder="Cari nama roti..."
+            >
 
-    <button class="filter-kategori" data-kategori="keju">
-        Keju
-    </button>data-harga="10000" data-diskon="5"
-
-    <button class="filter-kategori" data-kategori="susu">
-        Susu
-    </button>data-harga="9000" data-diskon="0"
-</div>
+            <div id="kategori">
+                <button class="filter-kategori" data-kategori="semua">Semua</button>
+                <button class="filter-kategori" data-kategori="cokelat">Cokelat</button>
+                <button class="filter-kategori" data-kategori="keju">Keju</button>
+                <button class="filter-kategori" data-kategori="susu">Susu</button>
             </div>
 
-            <div class="produk"><button class="tambah-keranjang">Tambah ke Keranjang</button>
-                <h3>Roti Keju<button class="tambah-keranjang" data-harga="10000">
-    Tambah ke Keranjang
-</button>
-            </div><div class="produk" data-kategori="keju"></div>
+            <div class="produk" data-kategori="cokelat">
+                <h3>Roti Cokelat</h3>
+                <p>Harga: Rp8.000</p>
+                <p>Diskon: 10%</p>
 
-            <div class="produk"><button class="tambah-keranjang">Tambah ke Keranjang</button>
-                <h3>Roti Susu<button class="tambah-keranjang" data-harga="9000">
-    Tambah ke Keranjang
-</button>
-            </div><div class="produk" data-kategori="susu"></div>
+                <button class="tambah-keranjang"
+                    data-nama="Roti Cokelat"
+                    data-harga="8000"
+                    data-diskon="10">
+                    Tambah ke Keranjang
+                </button>
+            </div>
+
+            <div class="produk" data-kategori="keju">
+                <h3>Roti Keju</h3>
+                <p>Harga: Rp10.000</p>
+                <p>Diskon: 5%</p>
+
+                <button class="tambah-keranjang"
+                    data-nama="Roti Keju"
+                    data-harga="10000"
+                    data-diskon="5">
+                    Tambah ke Keranjang
+                </button>
+            </div>
+
+            <div class="produk" data-kategori="susu">
+                <h3>Roti Susu</h3>
+                <p>Harga: Rp9.000</p>
+                <p>Tanpa diskon</p>
+
+                <button class="tambah-keranjang"
+                    data-nama="Roti Susu"
+                    data-harga="9000"
+                    data-diskon="0">
+                    Tambah ke Keranjang
+                </button>
+            </div>
+
         </section>
+
+        <section id="keranjang">
+            <h2>Keranjang Belanja</h2>
+            <ul id="daftar-belanja"></ul>
+        </section>
+
+        <section id="checkout">
+            <h2>Checkout</h2>
+
+            <button id="buka-checkout" type="button">
+                Lanjut Checkout
+            </button>
+
+            <form id="form-checkout" hidden>
+                <label for="nama-pelanggan">Nama:</label>
+                <input type="text" id="nama-pelanggan" required>
+
+                <label for="alamat-pelanggan">Alamat:</label>
+                <textarea id="alamat-pelanggan" required></textarea>
+
+                <button type="submit">
+                    Konfirmasi Pesanan
+                </button>
+            </form>
+        </section>
+
     </main>
 
     <footer id="kontak">
@@ -73,21 +120,7 @@
         <p>&copy; 2026 Roti Lezat</p>
     </footer>
 
-</body><script src="script.js"></script>
-</html><p>Keranjang: <span id="jumlah">0</span></p><section id="checkout">
-    <h2>Checkout</h2>
+    <script src="script.js"></script>
 
-    <button id="buka-checkout" type="button">
-        Lanjut Checkout
-    </button>
-
-    <form id="form-checkout" hidden>
-        <label for="nama-pelanggan">Nama:</label>
-        <input type="text" id="nama-pelanggan" required>
-
-        <label for="alamat-pelanggan">Alamat:</label>
-        <textarea id="alamat-pelanggan" required></textarea>
-
-        <button type="submit">Konfirmasi Pesanan</button>
-    </form>
-</section>
+</body>
+</html>
