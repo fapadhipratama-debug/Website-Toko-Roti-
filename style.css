@@ -409,4 +409,37 @@ footer {
     border-radius: 12px;
     margin: 15px auto;
     display: block;
+}/* NOTIFIKASI KERANJANG */
+
+.notifikasi {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #7b3f20;
+    color: white;
+    padding: 15px 22px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px #00000030;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: 0.3s;
+
+    z-index: 2000;
+}
+
+.notifikasi.aktif {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+@media (max-width: 480px) {
+    .notifikasi {
+        left: 15px;
+        right: 15px;
+        bottom: 15px;
+        text-align: center;
+    }
 }
