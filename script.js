@@ -232,7 +232,7 @@ const judulDetail = document.getElementById("judul-detail");
 const deskripsiDetail = document.getElementById("deskripsi-detail");
 
 const hargaDetail = document.getElementById("harga-detail");
-
+const gambarDetail = document.getElementById("gambar-detail");
 const tombolTutup = document.getElementById("tutup-detail");
 
 tombolDetail.forEach(function(button) {
@@ -254,7 +254,12 @@ tombolDetail.forEach(function(button) {
         );
 
         judulDetail.textContent = nama;
+const gambarProduk = produk.querySelector(".gambar-produk");
 
+if (gambarProduk) {
+    gambarDetail.src = gambarProduk.src;
+    gambarDetail.alt = nama;
+}
         deskripsiDetail.textContent = button.dataset.deskripsi;
 
         hargaDetail.textContent =
