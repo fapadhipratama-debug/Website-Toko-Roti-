@@ -190,3 +190,171 @@ button:hover {
         padding: 15px;
     }
 }
+/* =================================
+   DESAIN WEBSITE PROFESIONAL
+================================= */
+
+body {
+    line-height: 1.6;
+    background: #fffaf4;
+}
+
+/* HEADER */
+
+header {
+    padding: 22px 8%;
+    box-shadow: 0 3px 15px #00000015;
+}
+
+header h1 {
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+nav a {
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd6a5;
+}
+
+/* BERANDA */
+
+#beranda {
+    background: linear-gradient(
+        135deg,
+        #f8dfc5,
+        #edc49d
+    );
+    padding: 110px 20px;
+    border-radius: 0 0 25px 25px;
+}
+
+#beranda h2 {
+    font-size: clamp(28px, 5vw, 46px);
+    color: #603719;
+    font-weight: 800;
+}
+
+#beranda p {
+    font-size: 17px;
+    color: #65452f;
+}
+
+#beranda a {
+    display: inline-block;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#beranda a:hover {
+    transform: translateY(-3px);
+}
+
+/* PRODUK */
+
+#produk {
+    padding: 80px 20px;
+}
+
+#produk h2,
+#keranjang h2,
+#checkout h2 {
+    color: #603719;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.produk {
+    width: 280px;
+    min-height: 190px;
+    padding: 30px 22px;
+    border: 1px solid #f0e1d1;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px #6b402015;
+    transition: 0.3s;
+}
+
+.produk:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px #6b402025;
+}
+
+.produk h3 {
+    font-size: 21px;
+}
+
+.produk p {
+    margin: 8px 0;
+}
+
+/* TOMBOL */
+
+button {
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #a45e32;
+    opacity: 1;
+    transform: translateY(-2px);
+}
+
+/* PENCARIAN */
+
+#cari-produk {
+    outline: none;
+    font-size: 15px;
+}
+
+#cari-produk:focus {
+    border-color: #7b3f20;
+    box-shadow: 0 0 0 3px #7b3f2020;
+}
+
+/* KERANJANG */
+
+#keranjang,
+#checkout {
+    background: white;
+    border: 1px solid #f0e1d1;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px #00000008;
+    padding: 35px;
+    margin: 35px auto;
+    width: 90%;
+}
+
+#keranjang li {
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 60px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 480px) {
+
+    #beranda {
+        padding: 75px 15px;
+    }
+
+    .produk {
+        width: 100%;
+    }
+
+    #keranjang,
+    #checkout {
+        width: 95%;
+        padding: 20px;
+    }
+}
