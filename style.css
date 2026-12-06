@@ -1,0 +1,192 @@
+/* Pengaturan dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #7b3f20;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* Beranda */
+#beranda {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #f4d2ad;
+}
+
+#beranda h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+#beranda p {
+    margin-bottom: 25px;
+}
+
+#beranda a {
+    background-color: #7b3f20;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* Produk */
+#produk {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#produk h2 {
+    margin-bottom: 30px;
+}
+
+.produk {
+    display: inline-block;
+    background-color: white;
+    width: 250px;
+    padding: 30px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+.produk h3 {
+    margin-bottom: 15px;
+    color: #7b3f20;
+}
+
+/* Footer */
+footer {
+    background-color: #7b3f20;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}/* =================================
+   RESPONSIVE WEBSITE
+================================= */
+
+header {
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    margin-left: 0;
+}
+
+.produk {
+    vertical-align: top;
+    max-width: 100%;
+}
+
+#cari-produk {
+    width: min(100%, 420px);
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin: 15px 0;
+}
+
+#kategori {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px;
+}
+
+button {
+    cursor: pointer;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #7b3f20;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#checkout {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+#checkout input,
+#checkout textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* Tampilan tablet */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #beranda {
+        padding: 70px 20px;
+    }
+
+    #beranda h2 {
+        font-size: 28px;
+    }
+}
+
+/* Tampilan HP */
+@media (max-width: 480px) {
+    header {
+        padding: 20px;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    #beranda h2 {
+        font-size: 24px;
+    }
+
+    .produk {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    #checkout {
+        padding: 15px;
+    }
+}
