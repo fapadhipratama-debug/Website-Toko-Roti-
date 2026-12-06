@@ -18,7 +18,20 @@ try {
 }
 
 const tombolTambah = document.querySelectorAll(".tambah-keranjang");
+let timerNotifikasi;
 
+function tampilkanNotifikasi(pesan) {
+    const notifikasi = document.getElementById("notifikasi");
+
+    notifikasi.textContent = pesan;
+    notifikasi.classList.add("aktif");
+
+    clearTimeout(timerNotifikasi);
+
+    timerNotifikasi = setTimeout(function() {
+        notifikasi.classList.remove("aktif");
+    }, 2500);
+}
 
 // ==================================
 // 2. MENAMPILKAN KERANJANG
@@ -60,7 +73,9 @@ function tampilkanKeranjang() {
                 return produk.nama !== item.nama;
             });
 
-            tampilkanKeranjang();
+            tampilkanKeranjang();tampilkanNotifikasi(
+    nama + " berhasil ditambahkan ke keranjang!"
+);
         });
 
         li.appendChild(informasi);
