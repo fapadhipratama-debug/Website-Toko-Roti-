@@ -221,3 +221,49 @@ tombolKategori.forEach(function(tombol) {
 
 tampilkanKeranjang();
 filterProduk();
+// DETAIL PRODUK
+
+const tombolDetail = document.querySelectorAll(".lihat-detail");
+
+const modalDetail = document.getElementById("modal-detail");
+
+const judulDetail = document.getElementById("judul-detail");
+
+const deskripsiDetail = document.getElementById("deskripsi-detail");
+
+const hargaDetail = document.getElementById("harga-detail");
+
+const tombolTutup = document.getElementById("tutup-detail");
+
+tombolDetail.forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        const produk = button.closest(".produk");
+
+        const nama = produk.querySelector("h3").textContent;
+
+        const tombolBeli = produk.querySelector(".tambah-keranjang");
+
+        const harga = Number(tombolBeli.dataset.harga);
+
+        const diskon = Number(tombolBeli.dataset.diskon) || 0;
+
+        const hargaAkhir = Math.round(
+            harga * (100 - diskon) / 100
+        );
+
+        judulDetail.textContent = nama;
+
+        deskripsiDetail.textContent = button.dataset.deskripsi;
+
+        hargaDetail.textContent =
+            "Rp" + hargaAkhir.toLocaleString("id-ID");
+
+        modalDetail.hidden = false;
+    });
+});
+
+tombolTutup.addEventListener("click", function() {
+    modalDetail.hidden = true;
+});
